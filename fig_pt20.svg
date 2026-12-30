@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="Tajawal, Segoe UI, Arial, sans-serif">
+<rect width="720" height="400" fill="#f6f6fb"/>
+<text x="700" y="30" text-anchor="end" font-size="17" font-weight="700" fill="#191646">مقطع من الجدول الدوري (العناصر ١ – ٢٠)</text>
+<text x="70" y="56" text-anchor="middle" font-size="14" fill="#5c6076">١</text>
+<text x="150" y="56" text-anchor="middle" font-size="14" fill="#5c6076">٢</text>
+<text x="230" y="56" text-anchor="middle" font-size="14" fill="#5c6076">١٣</text>
+<text x="310" y="56" text-anchor="middle" font-size="14" fill="#5c6076">١٤</text>
+<text x="390" y="56" text-anchor="middle" font-size="14" fill="#5c6076">١٥</text>
+<text x="470" y="56" text-anchor="middle" font-size="14" fill="#5c6076">١٦</text>
+<text x="550" y="56" text-anchor="middle" font-size="14" fill="#5c6076">١٧</text>
+<text x="630" y="56" text-anchor="middle" font-size="14" fill="#5c6076">١٨</text>
+<rect x="32" y="68" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="40" y="86" font-size="12" fill="#5c6076" text-anchor="start">١</text>
+<text x="70" y="116" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">H</text>
+<rect x="592" y="68" width="76" height="66" rx="9" fill="#fdf1de" stroke="#f0d9b5"/>
+<text x="600" y="86" font-size="12" fill="#5c6076" text-anchor="start">٢</text>
+<text x="630" y="116" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">He</text>
+<rect x="32" y="144" width="76" height="66" rx="9" fill="#eae9fb" stroke="#c9c8ef"/>
+<text x="40" y="162" font-size="12" fill="#5c6076" text-anchor="start">٣</text>
+<text x="70" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Li</text>
+<rect x="112" y="144" width="76" height="66" rx="9" fill="#eae9fb" stroke="#c9c8ef"/>
+<text x="120" y="162" font-size="12" fill="#5c6076" text-anchor="start">٤</text>
+<text x="150" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Be</text>
+<rect x="192" y="144" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="200" y="162" font-size="12" fill="#5c6076" text-anchor="start">٥</text>
+<text x="230" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">B</text>
+<rect x="272" y="144" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="280" y="162" font-size="12" fill="#5c6076" text-anchor="start">٦</text>
+<text x="310" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">C</text>
+<rect x="352" y="144" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="360" y="162" font-size="12" fill="#5c6076" text-anchor="start">٧</text>
+<text x="390" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">N</text>
+<rect x="432" y="144" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="440" y="162" font-size="12" fill="#5c6076" text-anchor="start">٨</text>
+<text x="470" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">O</text>
+<rect x="512" y="144" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="520" y="162" font-size="12" fill="#5c6076" text-anchor="start">٩</text>
+<text x="550" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">F</text>
+<rect x="592" y="144" width="76" height="66" rx="9" fill="#fdf1de" stroke="#f0d9b5"/>
+<text x="600" y="162" font-size="12" fill="#5c6076" text-anchor="start">١٠</text>
+<text x="630" y="192" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Ne</text>
+<rect x="32" y="220" width="76" height="66" rx="9" fill="#eae9fb" stroke="#c9c8ef"/>
+<text x="40" y="238" font-size="12" fill="#5c6076" text-anchor="start">١١</text>
+<text x="70" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Na</text>
+<rect x="112" y="220" width="76" height="66" rx="9" fill="#eae9fb" stroke="#c9c8ef"/>
+<text x="120" y="238" font-size="12" fill="#5c6076" text-anchor="start">١٢</text>
+<text x="150" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Mg</text>
+<rect x="192" y="220" width="76" height="66" rx="9" fill="#eae9fb" stroke="#c9c8ef"/>
+<text x="200" y="238" font-size="12" fill="#5c6076" text-anchor="start">١٣</text>
+<text x="230" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Al</text>
+<rect x="272" y="220" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="280" y="238" font-size="12" fill="#5c6076" text-anchor="start">١٤</text>
+<text x="310" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Si</text>
+<rect x="352" y="220" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="360" y="238" font-size="12" fill="#5c6076" text-anchor="start">١٥</text>
+<text x="390" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">P</text>
+<rect x="432" y="220" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="440" y="238" font-size="12" fill="#5c6076" text-anchor="start">١٦</text>
+<text x="470" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">S</text>
+<rect x="512" y="220" width="76" height="66" rx="9" fill="#ffffff" stroke="#d5d6e6"/>
+<text x="520" y="238" font-size="12" fill="#5c6076" text-anchor="start">١٧</text>
+<text x="550" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Cl</text>
+<rect x="592" y="220" width="76" height="66" rx="9" fill="#fdf1de" stroke="#f0d9b5"/>
+<text x="600" y="238" font-size="12" fill="#5c6076" text-anchor="start">١٨</text>
+<text x="630" y="268" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Ar</text>
+<rect x="32" y="296" width="76" height="66" rx="9" fill="#eae9fb" stroke="#c9c8ef"/>
+<text x="40" y="314" font-size="12" fill="#5c6076" text-anchor="start">١٩</text>
+<text x="70" y="344" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">K</text>
+<rect x="112" y="296" width="76" height="66" rx="9" fill="#eae9fb" stroke="#c9c8ef"/>
+<text x="120" y="314" font-size="12" fill="#5c6076" text-anchor="start">٢٠</text>
+<text x="150" y="344" font-size="26" font-weight="700" fill="#191646" text-anchor="middle">Ca</text>
+<g font-size="13" fill="#5c6076" text-anchor="middle">
+<rect x="32" y="374" width="14" height="14" rx="3" fill="#eae9fb" stroke="#c9c8ef"/><text x="96" y="386">فلز</text>
+<rect x="150" y="374" width="14" height="14" rx="3" fill="#ffffff" stroke="#d5d6e6"/><text x="214" y="386">لافلز</text>
+<rect x="268" y="374" width="14" height="14" rx="3" fill="#fdf1de" stroke="#f0d9b5"/><text x="340" y="386">غاز نبيل</text>
+</g></svg>

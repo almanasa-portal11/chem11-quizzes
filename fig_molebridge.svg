@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Tajawal, Segoe UI, Arial, sans-serif">
+  <rect width="760" height="420" fill="#f6f6fb"/>
+  <text x="730" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#191646">خريطة المول: العلاقة بين الكتلة والمول والجسيمات والحجم</text>
+  <circle cx="380" cy="215" r="72" fill="#191646"/>
+  <text x="380" y="208" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">المول</text>
+  <text x="380" y="240" text-anchor="middle" font-size="16" fill="#d6d5f5">mol</text>
+
+  <g stroke="#3730a3" stroke-width="3" fill="none">
+    <line x1="380" y1="143" x2="380" y2="96"/>
+    <line x1="380" y1="287" x2="380" y2="334"/>
+    <line x1="308" y1="215" x2="212" y2="215"/>
+    <line x1="452" y1="215" x2="548" y2="215"/>
+  </g>
+  <g fill="#3730a3">
+    <polygon points="380,88 374,102 386,102"/>
+    <polygon points="380,342 374,328 386,328"/>
+    <polygon points="204,215 218,209 218,221"/>
+    <polygon points="556,215 542,209 542,221"/>
+  </g>
+
+  <g font-size="16" fill="#191646" text-anchor="middle" font-weight="600">
+    <text x="380" y="82">عدد الجسيمات (ذرات أو جزيئات)</text>
+    <text x="380" y="366">حجم الغاز عند الظروف القياسية (لتر)</text>
+    <text x="120" y="209">الكتلة (جرام)</text>
+    <text x="646" y="209">الصيغة</text>
+  </g>
+  <g font-size="14" fill="#8a4b06" text-anchor="middle">
+    <text x="380" y="62">× ٦٫٠٢ × ١٠²³</text>
+    <text x="380" y="386">÷ ٢٢٫٤</text>
+    <text x="120" y="232">÷ الكتلة المولية</text>
+    <text x="646" y="232">الصيغة الجزيئية</text>
+  </g>
+</svg>
